@@ -1,5 +1,4 @@
 
-
 export const Form = () => {
     const handleSubmit = async (ev) => {
         ev.preventDefault();
@@ -14,7 +13,7 @@ export const Form = () => {
             <form onSubmit={handleSubmit} action="">
                 <input type="textarea" name="tarea" id="tarea" placeholder="tarea" />
                 <textarea name="descripcion" id="descripcion" placeholder="descripción" />
-                <input type="submit" />
+                <button type="submit">Añadir</button>
             </form>
         </div>
     )
