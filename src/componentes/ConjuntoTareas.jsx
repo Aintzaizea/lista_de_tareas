@@ -1,5 +1,4 @@
-
-/* aquí importamos la tarea inddividual */
+import { TareaIndividual }  from "./TareaIndividual.jsx"
 
 export const ConjuntoTareas = () => {
   return (
@@ -8,7 +7,7 @@ export const ConjuntoTareas = () => {
     <div>
         <h2>Mostrar tareas</h2>
         <ul>
-            <li>Tarea individual ejemplo {/* aqui luego metemos la tarea indidivual */}</li>
+            <li><TareaIndividual/></li>
         </ul>
     </div>
   )
