@@ -1,0 +1,38 @@
+.tarea-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 15px;
+  border: 1px solid rgb(224, 224, 224);
+  border-radius: 5px;
+  margin-bottom: 8px;
+}
+
+.tarea-texto.finalizada {
+  color: rgb(176, 176, 176);
+}
+
+.tarea-botones {
+  display: flex;
+  gap: 8px;
+}
+
+.btn {
+  color: rgb(255, 255, 255);
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-pendiente {
+  background-color: rgb(21, 115, 71);
+}
+
+.btn-finalizada {
+  background-color: rgb(26, 26, 26);
+}
+
+.btn-eliminar {
+  background-color: rgb(220, 53, 69);
+}
