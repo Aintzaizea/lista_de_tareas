@@ -1,6 +1,6 @@
 import { useReducer } from 'react';
 import { useLocalStorage} from './useLocalStorage.js';
-import {todoReducer} from './reducer/todoReducer.js';
+import {todoReducer} from '../reducer/todoReducer.js';
 
 const inicio = () => {
     return JSON.parse (localStorage.getItem('todos')) || [];

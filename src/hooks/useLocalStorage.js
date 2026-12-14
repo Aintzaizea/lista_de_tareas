@@ -1,7 +1,7 @@
 import { useEffect } from "react"
 
 export const useLocalStorage = (clave, valor) =>{
-    useEffect = (()=>{
+    useEffect (() => {
         localStorage.setItem(clave, JSON.stringify(valor));
     }, [clave, valor]);
-}
+};
