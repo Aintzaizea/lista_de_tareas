@@ -1,8 +1,7 @@
 
-export const Form = () => {
+export const Form = ({ handleNewTodo }) => {
     const handleSubmit = async (ev) => {
         ev.preventDefault();
-        ev.target.reset();
 
         /*capturar imput de tarea individual y otro de descripicion*/
         const tarea = ev.target.tarea.value.trim();
@@ -10,7 +9,7 @@ export const Form = () => {
 
         if (!tarea) return;
 
-        handleNewTodo(nuevaTarea);
+        handleNewTodo(tarea, descripcion);
         ev.target.reset();
     };
 

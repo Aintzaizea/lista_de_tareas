@@ -29,14 +29,14 @@ export const useTodoList = () => {
 
     const handleDeleteTodo = (id) => {
         dispatch({
-            type:'[TODO], add todo',
+            type:'[TODO] delete todo',
             payload: id,
         });
     };
 
     const handleToggleTodo = (id) => {
         dispatch({
-            type:'[TODO], add todo',
+            type:'[TODO] toggle todo',
             payload: id,
         });
     };
